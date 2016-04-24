@@ -1,4 +1,4 @@
 ## オリジナル
 ### 構造
 ### 性能
-![aa](wiki/mnist/1_original/figure_1.png)
+![figure](https://github.com/ysasaki6023/NeuralNetworkStudy/blob/master/mnist/figure_1.png)
