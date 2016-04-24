@@ -1,5 +1,7 @@
 Chainer exampleの中のGPU exampleを走らせるのが目的。
+
 一点、init関数をフレキシブルに書くよう変更。
+
 ### 構造
     class MnistMLPParallel(chainer.Chain):
         def __init__(self, n_in, n_units, n_out):
