@@ -1,5 +1,5 @@
 ## Cifer10のイメージ分析
-![Output](NeuralNetworkStudy/cifar01/Output/figure_1.png)
+![Output](https://github.com/ysasaki6023/NeuralNetworkStudy/blob/master/cifar01/Output/figure_1.png)
 ## ベースライン
     def __init__(self,$
                  I_colors, I_Xunit, I_Yunit, F_unit,$
@@ -157,4 +157,3 @@ CifarAnalysis("Output/Unit50",$
               P2C_filter=3, P2C_feature=32, P2P_ksize=3,P2N_Normalize=False,$
               P3C_filter=3, P3C_feature=32, P3P_ksize=3,P3N_Normalize=False,$
               L1_dropout=0.0, L2_dropout=0.0, L2_unit   = 50)$
-
